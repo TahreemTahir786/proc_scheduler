@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  scheduler:
+    build: .
+    container_name: lab_scheduler
+    volumes:
+      - .:/app
+    command: python -m app.main
