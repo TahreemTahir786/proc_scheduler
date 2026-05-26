@@ -1,6 +1,6 @@
 # Multi-Resource Scheduling Optimisation Simulator 
 
-This project implements a generic diagnostic-lab scheduling simulator designed to model high-complexity workflows involving multiple constrained resources, including skilled human operators, machine compatibility, job urgency, processing times, and ingredient availability. The simulator was built as a proof-of-concept for a scheduling optimisation role focused on replacing inefficient FIFO-style operational sequencing with more intelligent heuristic scheduling.
+This project implements a generic diagnostic-lab scheduling simulator designed to model high-complexity workflows involving multiple constrained resources, including skilled human operators, machine compatibility, job urgency, processing times, and ingredient availability. The simulator was built as concept for replacing inefficient FIFO-style operational sequencing with more intelligent heuristic scheduling.
 
 like single-server queue demonstrations, this simulator models the scheduling problem as a constrained multi-resource assignment problem. At each decision epoch, feasible job-pharmacist-machine triplets are enumerated and scored, and a conflict-free assignment set is selected, enabling realistic parallel scheduling.
 
